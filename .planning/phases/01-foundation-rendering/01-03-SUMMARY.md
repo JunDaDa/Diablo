@@ -70,7 +70,7 @@ completed: 2026-03-16
 - **Duration:** ~9 min
 - **Started:** 2026-03-15T22:29:28Z
 - **Completed:** 2026-03-16T22:38:00Z
-- **Tasks:** 2 completed (Task 3 awaiting visual verification checkpoint)
+- **Tasks:** 3 completed (Tasks 1–2 TDD + Task 3 visual verification approved by user)
 - **Files modified:** 10 (5 created, 5 modified)
 
 ## Accomplishments
@@ -88,6 +88,8 @@ Each task was committed atomically:
 2. **Task 1 GREEN: wobble.gdshader, hit_flash.gdshader, Player.gd, Enemy.gd** - `fd32420` (feat)
 3. **Task 2 RED: Failing tests for ItemDrop outline** - `9ab876e` (test)
 4. **Task 2 GREEN: outline.gdshader, ItemDrop.gd, ItemDrop.tscn** - `ce6641a` (feat)
+
+5. **Task 3: Visual verification checkpoint** — approved by user (no code commit needed)
 
 _Note: TDD tasks committed as RED then GREEN phases_
 
@@ -134,20 +136,14 @@ _Note: TDD tasks committed as RED then GREEN phases_
 
 ## User Setup Required
 
-**Visual verification required (Task 3 checkpoint):** Open Godot editor at `F:\Diablo\diablo-client`, press F5, and verify:
-- Sprites wobble continuously with visible vertical bounce (~5px) and squash/stretch
-- Two sprites wobble at visibly different speeds (not in sync)
-- take_damage() on player produces white flash that fades over ~0.12s, then wobble resumes
-- ItemDrop with apply_rarity_outline("rare") shows yellow 2px outline
-- ItemDrop with apply_rarity_outline("unique") shows gold 3px outline
-- Normal/magic items show no outline
+None - visual verification checkpoint was completed and approved by user on 2026-03-16.
 
 ## Next Phase Readiness
 
 - All 5 REND requirements implemented (REND-01, REND-02 from Plan 02; REND-03, REND-04, REND-05 from this plan)
 - Full GUT suite: 10/10 tests passing headlessly
-- Phase 1 complete pending human visual checkpoint approval
-- Phase 2 (combat) can begin once visual checkpoint passes
+- Phase 1 complete — visual checkpoint approved, all REND requirements confirmed working
+- Phase 2 (combat) is ready to begin
 
 ## Self-Check: PASSED
 
