@@ -3,6 +3,7 @@ extends CharacterBody2D
 
 const WOBBLE_SHADER := preload("res://src/shaders/wobble.gdshader")
 const FLASH_SHADER := preload("res://src/shaders/hit_flash.gdshader")
+const SPEED := 200.0
 
 @onready var _sprite: Sprite2D = $Sprite2D
 
@@ -17,6 +18,11 @@ func _ready() -> void:
 	_sprite.set_instance_shader_parameter("amplitude", 5.0)
 	_sprite.set_instance_shader_parameter("squash_amount", 0.15)
 
+
+func _physics_process(_delta: float) -> void:
+	var dir := Input.get_vector("ui_left", "ui_right", "ui_up", "ui_down")
+	velocity = dir * SPEED
+	move_and_slide()
 
 func take_damage(amount: int) -> void:
 	Events.damage_dealt.emit(self, amount)
