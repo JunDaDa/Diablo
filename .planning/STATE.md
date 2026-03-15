@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-foundation-rendering-01-02-PLAN.md
-last_updated: "2026-03-15T22:28:21.219Z"
+stopped_at: Completed 01-foundation-rendering-01-03-PLAN.md (awaiting visual checkpoint)
+last_updated: "2026-03-15T22:40:12.470Z"
 last_activity: 2026-03-16 -- Completed plan 01-01 (project scaffold + GUT install)
 progress:
   total_phases: 6
-  completed_phases: 0
+  completed_phases: 1
   total_plans: 3
-  completed_plans: 2
+  completed_plans: 3
   percent: 33
 ---
 
@@ -51,6 +51,7 @@ Progress: [███░░░░░░░] 33%
 
 *Updated after each plan completion*
 | Phase 01-foundation-rendering P02 | 1 | 2 tasks | 9 files |
+| Phase 01-foundation-rendering P03 | 9 min | 2 tasks | 10 files |
 
 ## Accumulated Context
 
@@ -65,6 +66,9 @@ Recent decisions affecting current work:
 - [Phase 01-foundation-rendering]: Set textures/canvas_textures/default_texture_filter=0 project-wide for Nearest filtering on all sprites
 - [Phase 01-foundation-rendering]: Used baby_alien.png from Brotato enemies as enemy placeholder — first alphabetically
 - [Phase 01-foundation-rendering]: tileset.tres uses null texture TileSetAtlasSource — shape and size params sufficient for Y-sort math
+- [Phase 01-foundation-rendering]: Outline shader uses if-else branching instead of early return — GL Compatibility headless renderer rejects return in fragment function
+- [Phase 01-foundation-rendering]: Flash implementation swaps full ShaderMaterial (not a uniform on wobble material) — keeps wobble and flash independent, flash restores wobble via tween callback
+- [Phase 01-foundation-rendering]: instance uniform confirmed: set_instance_shader_parameter on Sprite2D CanvasItem node, not on ShaderMaterial
 
 ### Pending Todos
 
@@ -79,6 +83,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-15T22:28:21.216Z
-Stopped at: Completed 01-foundation-rendering-01-02-PLAN.md
+Last session: 2026-03-15T22:39:55.642Z
+Stopped at: Completed 01-foundation-rendering-01-03-PLAN.md (awaiting visual checkpoint)
 Resume file: None

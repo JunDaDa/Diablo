@@ -12,7 +12,7 @@ This roadmap delivers a vertical slice of an auto-battle ARPG: one playable clas
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: Foundation & Rendering** - Isometric world, sprites, GPU shaders, and project scaffolding
+- [x] **Phase 1: Foundation & Rendering** - Isometric world, sprites, GPU shaders, and project scaffolding (completed 2026-03-15)
 - [ ] **Phase 2: Auto-Combat Core** - Player character with automatic movement, weapon targeting, skills, and hit feedback
 - [ ] **Phase 3: Enemies & Encounters** - Monster AI with behavior trees, champion affixes, and boss encounter
 - [ ] **Phase 4: Itemization** - Random affix engine, rarity tiers, loot tables, sockets, and loot filtering
@@ -129,7 +129,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation & Rendering | 2/3 | In Progress|  |
+| 1. Foundation & Rendering | 3/3 | Complete   | 2026-03-15 |
 | 2. Auto-Combat Core | 0/3 | Not started | - |
 | 3. Enemies & Encounters | 0/3 | Not started | - |
 | 4. Itemization | 0/4 | Not started | - |
