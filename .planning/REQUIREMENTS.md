@@ -7,11 +7,11 @@
 
 ### Core Rendering
 
-- [ ] **REND-01**: 2.5D isometric game world with tile-based rendering
-- [ ] **REND-02**: Characters and monsters rendered as simple sprite images
-- [ ] **REND-03**: Idle wobble/bounce animation via GPU shader (position offset + squash/stretch, not CPU)
-- [ ] **REND-04**: Hit flash shader for damage feedback (white flash on hit)
-- [ ] **REND-05**: Outline/highlight shader for item rarity indication
+- [x] **REND-01**: 2.5D isometric game world with tile-based rendering
+- [x] **REND-02**: Characters and monsters rendered as simple sprite images
+- [x] **REND-03**: Idle wobble/bounce animation via GPU shader (position offset + squash/stretch, not CPU)
+- [x] **REND-04**: Hit flash shader for damage feedback (white flash on hit)
+- [x] **REND-05**: Outline/highlight shader for item rarity indication
 
 ### Auto Combat
 
@@ -96,11 +96,11 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| REND-01 | Phase 1 | Pending |
-| REND-02 | Phase 1 | Pending |
-| REND-03 | Phase 1 | Pending |
-| REND-04 | Phase 1 | Pending |
-| REND-05 | Phase 1 | Pending |
+| REND-01 | Phase 1 | Complete |
+| REND-02 | Phase 1 | Complete |
+| REND-03 | Phase 1 | Complete |
+| REND-04 | Phase 1 | Complete |
+| REND-05 | Phase 1 | Complete |
 | CMBT-01 | Phase 2 | Pending |
 | CMBT-02 | Phase 2 | Pending |
 | CMBT-03 | Phase 2 | Pending |
