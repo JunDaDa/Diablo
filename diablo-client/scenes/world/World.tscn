@@ -1,30 +1,27 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene format=3 uid="uid://dlvx51k3hebgc"]
 
 [ext_resource type="PackedScene" path="res://scenes/entities/player/Player.tscn" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/entities/enemy/Enemy.tscn" id="2"]
-[ext_resource type="Resource" path="res://assets/tiles/tileset.tres" id="3"]
-[ext_resource type="Script" path="res://scenes/world/World.gd" id="4"]
+[ext_resource type="TileSet" uid="uid://d0hpwg3ri5iyn" path="res://assets/tiles/tileset.tres" id="3"]
+[ext_resource type="Script" uid="uid://bdoer02x7wvuj" path="res://scenes/world/World.gd" id="4"]
 
-[node name="World" type="Node2D"]
+[node name="World" type="Node2D" unique_id=666652865]
 script = ExtResource("4")
-y_sort_enabled = false
 
-[node name="GroundLayer" type="TileMapLayer" parent="."]
+[node name="GroundLayer" type="TileMapLayer" parent="." unique_id=1588786764]
 tile_set = ExtResource("3")
-y_sort_enabled = false
 
-[node name="SortableLayer" type="Node2D" parent="."]
+[node name="SortableLayer" type="Node2D" parent="." unique_id=1140275237]
 y_sort_enabled = true
 
-[node name="WallLayer" type="TileMapLayer" parent="SortableLayer"]
+[node name="WallLayer" type="TileMapLayer" parent="SortableLayer" unique_id=1279189970]
+y_sort_enabled = true
 tile_set = ExtResource("3")
+
+[node name="Entities" type="Node2D" parent="SortableLayer" unique_id=1739292171]
 y_sort_enabled = true
 
-[node name="Entities" type="Node2D" parent="SortableLayer"]
-y_sort_enabled = true
+[node name="Player" parent="SortableLayer/Entities" unique_id=332990881 instance=ExtResource("1")]
 
-[node name="Player" parent="Entities" instance=ExtResource("1")]
-position = Vector2(0, 0)
-
-[node name="Enemy" parent="Entities" instance=ExtResource("2")]
+[node name="Enemy" parent="SortableLayer/Entities" unique_id=590213345 instance=ExtResource("2")]
 position = Vector2(128, 64)
