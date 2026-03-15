@@ -3,6 +3,7 @@
 extends Node
 
 const ItemDropScene := preload("res://scenes/items/ItemDrop.tscn")
+const _ITEM_PLACEHOLDER := preload("res://assets/sprites/player/potato.png")
 
 func _ready() -> void:
 	if not OS.is_debug_build():
@@ -39,5 +40,6 @@ func _cmd_spawn_item(rarity: String = "rare") -> void:
 	var item: ItemDrop = ItemDropScene.instantiate()
 	world.add_child(item)
 	item.global_position = Vector2(200, 200)
+	item.get_node("Sprite2D").texture = _ITEM_PLACEHOLDER
 	item.apply_rarity_outline(rarity)
 	LimboConsole.info("Spawned ItemDrop with rarity '%s'." % rarity)
