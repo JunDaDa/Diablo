@@ -96,46 +96,46 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| REND-01 | — | Pending |
-| REND-02 | — | Pending |
-| REND-03 | — | Pending |
-| REND-04 | — | Pending |
-| REND-05 | — | Pending |
-| CMBT-01 | — | Pending |
-| CMBT-02 | — | Pending |
-| CMBT-03 | — | Pending |
-| CMBT-04 | — | Pending |
-| CMBT-05 | — | Pending |
-| CMBT-06 | — | Pending |
-| CMBT-07 | — | Pending |
-| CMBT-08 | — | Pending |
-| ITEM-01 | — | Pending |
-| ITEM-02 | — | Pending |
-| ITEM-03 | — | Pending |
-| ITEM-04 | — | Pending |
-| ITEM-05 | — | Pending |
-| ITEM-06 | — | Pending |
-| ITEM-07 | — | Pending |
-| ITEM-08 | — | Pending |
-| PROG-01 | — | Pending |
-| PROG-02 | — | Pending |
-| PROG-03 | — | Pending |
-| PROG-04 | — | Pending |
-| PROG-05 | — | Pending |
-| DUNG-01 | — | Pending |
-| DUNG-02 | — | Pending |
-| DUNG-03 | — | Pending |
-| DUNG-04 | — | Pending |
-| UI-01 | — | Pending |
-| UI-02 | — | Pending |
-| UI-03 | — | Pending |
-| UI-04 | — | Pending |
+| REND-01 | Phase 1 | Pending |
+| REND-02 | Phase 1 | Pending |
+| REND-03 | Phase 1 | Pending |
+| REND-04 | Phase 1 | Pending |
+| REND-05 | Phase 1 | Pending |
+| CMBT-01 | Phase 2 | Pending |
+| CMBT-02 | Phase 2 | Pending |
+| CMBT-03 | Phase 2 | Pending |
+| CMBT-04 | Phase 2 | Pending |
+| CMBT-05 | Phase 2 | Pending |
+| CMBT-06 | Phase 3 | Pending |
+| CMBT-07 | Phase 3 | Pending |
+| CMBT-08 | Phase 3 | Pending |
+| ITEM-01 | Phase 4 | Pending |
+| ITEM-02 | Phase 4 | Pending |
+| ITEM-03 | Phase 4 | Pending |
+| ITEM-04 | Phase 4 | Pending |
+| ITEM-05 | Phase 4 | Pending |
+| ITEM-06 | Phase 4 | Pending |
+| ITEM-07 | Phase 4 | Pending |
+| ITEM-08 | Phase 4 | Pending |
+| PROG-01 | Phase 6 | Pending |
+| PROG-02 | Phase 6 | Pending |
+| PROG-03 | Phase 6 | Pending |
+| PROG-04 | Phase 2 | Pending |
+| PROG-05 | Phase 6 | Pending |
+| DUNG-01 | Phase 5 | Pending |
+| DUNG-02 | Phase 5 | Pending |
+| DUNG-03 | Phase 5 | Pending |
+| DUNG-04 | Phase 5 | Pending |
+| UI-01 | Phase 6 | Pending |
+| UI-02 | Phase 6 | Pending |
+| UI-03 | Phase 6 | Pending |
+| UI-04 | Phase 6 | Pending |
 
 **Coverage:**
 - v1 requirements: 34 total
-- Mapped to phases: 0
-- Unmapped: 34
+- Mapped to phases: 34
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-15*
-*Last updated: 2026-03-15 after initial definition*
+*Last updated: 2026-03-15 after roadmap creation*
