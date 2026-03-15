@@ -7,6 +7,7 @@ const FLASH_SHADER := preload("res://src/shaders/hit_flash.gdshader")
 @onready var _sprite: Sprite2D = $Sprite2D
 
 func _ready() -> void:
+	add_to_group("enemies")
 	# Apply wobble shader — instance uniform approach (one material, per-node speed)
 	var wobble_mat := ShaderMaterial.new()
 	wobble_mat.shader = WOBBLE_SHADER

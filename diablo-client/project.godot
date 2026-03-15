@@ -11,26 +11,29 @@ config_version=5
 [application]
 
 config/name="DiabloClient"
+run/main_scene="res://scenes/world/World.tscn"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
 config/run/main_scene="res://scenes/world/World.tscn"
-
-[physics]
-
-3d/physics_engine="Jolt Physics"
 
 [autoload]
 
 Game="*res://src/autoloads/Game.gd"
 Events="*res://src/autoloads/Events.gd"
-
-[rendering]
-
-rendering_device/driver.windows="d3d12"
-renderer/rendering_method="gl_compatibility"
-renderer/rendering_method.mobile="gl_compatibility"
-textures/canvas_textures/default_texture_filter=0
+LimboConsole="*res://addons/limbo_console/limbo_console.tscn"
+DevConsole="*res://src/autoloads/DevConsole.gd"
 
 [editor_plugins]
 
-enabled=PackedStringArray("res://addons/gut/plugin.cfg")
+enabled=PackedStringArray("res://addons/gut/plugin.cfg", "res://addons/limbo_console/plugin.cfg")
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+rendering_device/driver.windows="d3d12"
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
