@@ -31,12 +31,12 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. Idle wobble/bounce animation runs via GPU shader (visible oscillation on standing sprites)
   4. Hit flash shader triggers visibly when a test damage signal is sent
   5. Outline shader renders colored outlines on items/entities (rarity colors distinguishable)
-**Plans**: TBD
+**Plans**: 3 plans
 
 Plans:
-- [ ] 01-01: TBD
-- [ ] 01-02: TBD
-- [ ] 01-03: TBD
+- [ ] 01-01-PLAN.md -- Project scaffold: folder structure, GUT install, autoloads, test scaffolds
+- [ ] 01-02-PLAN.md -- Isometric world: TileMapLayer, Y-sort hierarchy, entity scenes with placeholder sprites
+- [ ] 01-03-PLAN.md -- GPU shaders: wobble, hit flash, outline; ItemDrop rarity wiring; visual checkpoint
 
 ### Phase 2: Auto-Combat Core
 **Goal**: A single playable class that autonomously moves toward enemies, attacks with weapons, uses skills, and delivers satisfying hit feedback
