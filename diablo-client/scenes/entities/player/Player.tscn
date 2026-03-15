@@ -13,4 +13,4 @@ texture = ExtResource("2")
 position_smoothing_enabled = true
 position_smoothing_speed = 5.0
 process_callback = 1
-zoom = Vector2(2.0, 2.0)
+zoom = Vector2(0.8, 0.8)
