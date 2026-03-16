@@ -15,11 +15,11 @@
 
 ### Auto Combat
 
-- [ ] **CMBT-01**: Fully automatic combat — character moves, attacks, and uses skills without player input
-- [ ] **CMBT-02**: Weapons auto-detect and attack nearest enemies (Area2D range detection, Brotato-style)
-- [ ] **CMBT-03**: Support melee (sweep/thrust) and ranged weapon types
-- [ ] **CMBT-04**: Skill hotbar with 4-6 auto-cast skills (Diablo 3 style design)
-- [ ] **CMBT-05**: Hit feedback "juice" (freeze frames, screen shake, flash, sound effects)
+- [x] **CMBT-01**: Fully automatic combat — character moves, attacks, and uses skills without player input
+- [x] **CMBT-02**: Weapons auto-detect and attack nearest enemies (Area2D range detection, Brotato-style)
+- [x] **CMBT-03**: Support melee (sweep/thrust) and ranged weapon types
+- [x] **CMBT-04**: Skill hotbar with 4-6 auto-cast skills (Diablo 3 style design)
+- [x] **CMBT-05**: Hit feedback "juice" (freeze frames, screen shake, flash, sound effects)
 - [ ] **CMBT-06**: Varied enemy types with different behaviors (LimboAI behavior trees)
 - [ ] **CMBT-07**: 1 Boss encounter with unique mechanics
 - [ ] **CMBT-08**: Champion/elite monster affix system (enhanced enemies with special properties)
@@ -40,7 +40,7 @@
 - [ ] **PROG-01**: XP and leveling system
 - [ ] **PROG-02**: Stat allocation on level up
 - [ ] **PROG-03**: Skill tree with unlock paths
-- [ ] **PROG-04**: 1 fully playable class in v1
+- [x] **PROG-04**: 1 fully playable class in v1
 - [ ] **PROG-05**: Respec system for skills and stats
 
 ### Dungeon & World
@@ -101,11 +101,11 @@
 | REND-03 | Phase 1 | Complete |
 | REND-04 | Phase 1 | Complete |
 | REND-05 | Phase 1 | Complete |
-| CMBT-01 | Phase 2 | Pending |
-| CMBT-02 | Phase 2 | Pending |
-| CMBT-03 | Phase 2 | Pending |
-| CMBT-04 | Phase 2 | Pending |
-| CMBT-05 | Phase 2 | Pending |
+| CMBT-01 | Phase 2 | Complete |
+| CMBT-02 | Phase 2 | Complete |
+| CMBT-03 | Phase 2 | Complete |
+| CMBT-04 | Phase 2 | Complete |
+| CMBT-05 | Phase 2 | Complete |
 | CMBT-06 | Phase 3 | Pending |
 | CMBT-07 | Phase 3 | Pending |
 | CMBT-08 | Phase 3 | Pending |
@@ -120,7 +120,7 @@
 | PROG-01 | Phase 6 | Pending |
 | PROG-02 | Phase 6 | Pending |
 | PROG-03 | Phase 6 | Pending |
-| PROG-04 | Phase 2 | Pending |
+| PROG-04 | Phase 2 | Complete |
 | PROG-05 | Phase 6 | Pending |
 | DUNG-01 | Phase 5 | Pending |
 | DUNG-02 | Phase 5 | Pending |

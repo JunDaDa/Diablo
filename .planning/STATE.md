@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-foundation-rendering Phase 1 (all 3 plans complete, visual checkpoint approved)
-last_updated: "2026-03-16T00:00:00.000Z"
-last_activity: 2026-03-16 -- Completed plan 01-03 (GPU shaders: wobble, hit flash, outline — visual checkpoint approved)
+stopped_at: Completed 02-auto-combat-core plan 02-01 (type contracts + test scaffolding)
+last_updated: "2026-03-16T00:16:16Z"
+last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs)
 progress:
   total_phases: 6
-  completed_phases: 2
-  total_plans: 3
-  completed_plans: 3
-  percent: 33
+  completed_phases: 1
+  total_plans: 4
+  completed_plans: 4
+  percent: 37
 ---
 
 # Project State
@@ -21,14 +21,14 @@ progress:
 See: .planning/PROJECT.md (updated 2026-03-15)
 
 **Core value:** Players experience the addictive loot grind loop with auto-combat -- configure builds, watch them fight, find better gear, grow stronger.
-**Current focus:** Phase 1: Foundation & Rendering
+**Current focus:** Phase 2: Auto-Combat Core
 
 ## Current Position
 
-Phase: 1 of 6 (Foundation & Rendering) — COMPLETE
-Plan: 3 of 3 in current phase — COMPLETE
-Status: Phase 1 complete, ready for Phase 2 (Combat Loop)
-Last activity: 2026-03-16 -- Completed plan 01-03 (GPU shaders — wobble, hit flash, outline — visual checkpoint approved)
+Phase: 2 of 6 (Auto-Combat Core) — IN PROGRESS
+Plan: 1 of 6 in current phase — COMPLETE
+Status: Phase 2 plan 02-01 complete — type contracts and test scaffolding done
+Last activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs, GUT green)
 
 Progress: [███░░░░░░░] 33%
 
@@ -69,6 +69,10 @@ Recent decisions affecting current work:
 - [Phase 01-foundation-rendering]: Outline shader uses if-else branching instead of early return — GL Compatibility headless renderer rejects return in fragment function
 - [Phase 01-foundation-rendering]: Flash implementation swaps full ShaderMaterial (not a uniform on wobble material) — keeps wobble and flash independent, flash restores wobble via tween callback
 - [Phase 01-foundation-rendering]: instance uniform confirmed: set_instance_shader_parameter on Sprite2D CanvasItem node, not on ShaderMaterial
+- [Phase 02-auto-combat-core P01]: Hitbox uses is_instance_valid + area is Hurtbox guard before damage dispatch — prevents deferred-deletion crashes
+- [Phase 02-auto-combat-core P01]: enable/disable on Hitbox/Hurtbox use set_deferred for CollisionShape2D.disabled, monitoring, monitorable — required for _physics_process calls
+- [Phase 02-auto-combat-core P01]: take_damage(damage, source) includes source param for future damage attribution without interface breakage
+- [Phase 02-auto-combat-core P01]: CollisionLayer/Mask values set in scene editor only — scripts document intent in comments, not code
 
 ### Pending Todos
 
@@ -82,6 +86,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T00:00:00.000Z
-Stopped at: Completed Phase 01-foundation-rendering — all 3 plans done, visual checkpoint approved, Phase 2 ready
+Last session: 2026-03-16T00:16:16Z
+Stopped at: Completed 02-auto-combat-core plan 02-01 — type contracts and test scaffolding complete
 Resume file: None
