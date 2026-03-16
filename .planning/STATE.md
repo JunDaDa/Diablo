@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-stopped_at: Completed 02-auto-combat-core plan 02-07 (skill auto-cast system + MeleeWeapon wiring)
-last_updated: "2026-03-16T00:53:06.978Z"
+stopped_at: "Completed 02-auto-combat-core plan 02-08 (hit juice: freeze frame + screen shake)"
+last_updated: "2026-03-16T00:59:20.016Z"
 last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs, GUT green)
 progress:
   total_phases: 6
   completed_phases: 1
   total_plans: 12
-  completed_plans: 10
+  completed_plans: 11
   percent: 33
 ---
 
@@ -58,6 +58,7 @@ Progress: [███░░░░░░░] 33%
 | Phase 02-auto-combat-core P05 | 4min | 2 tasks | 3 files |
 | Phase 02-auto-combat-core P06 | 2min | 2 tasks | 5 files |
 | Phase 02-auto-combat-core P07 | 3min | 2 tasks | 2 files |
+| Phase 02-auto-combat-core P08 | 4min | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -93,6 +94,9 @@ Recent decisions affecting current work:
 - [Phase 02-auto-combat-core]: MeleeWeapon wired via Player._ready() (not World.tscn) — player owns weapon lifecycle, _owner_entity set at runtime
 - [Phase 02-auto-combat-core]: Skill cooldowns initialize to full cooldown value in _ready() — prevents first-frame burst cast on game start
 - [Phase 02-auto-combat-core]: SELF_BUFF restore timer uses process_always=false — buff duration is gameplay time, pauses during freeze frames
+- [Phase 02-auto-combat-core]: create_timer(duration, true): process_always=true is mandatory for freeze_frame — timer must fire when time_scale=0 or game freeze becomes permanent
+- [Phase 02-auto-combat-core]: Camera registered via Game autoload (register_camera/get_camera) — Player calls in _ready(), World uses get_camera() — no fragile tree traversal
+- [Phase 02-auto-combat-core]: freeze_frame() called fire-and-forget from World._on_damage_dealt — no await at call site, async coroutine restores time_scale independently
 
 ### Pending Todos
 
@@ -106,6 +110,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T00:53:06.974Z
-Stopped at: Completed 02-auto-combat-core plan 02-07 (skill auto-cast system + MeleeWeapon wiring)
+Last session: 2026-03-16T00:59:20.013Z
+Stopped at: Completed 02-auto-combat-core plan 02-08 (hit juice: freeze frame + screen shake)
 Resume file: None
