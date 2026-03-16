@@ -48,12 +48,18 @@ Plans:
   3. Skill hotbar shows 4-6 skills that auto-cast on cooldown during combat
   4. Hits produce visible freeze frames, screen shake, flash effects, and sound
   5. One recognizable character class exists with a distinct visual identity and skill set
-**Plans**: TBD
+**Plans**: 9 plans
 
 Plans:
-- [ ] 02-01: TBD
-- [ ] 02-02: TBD
-- [ ] 02-03: TBD
+- [ ] 02-01-PLAN.md -- Wave 0: Resource type scripts (CharacterClass, WeaponData, SkillData, Hitbox, Hurtbox) + all 6 GUT test stubs
+- [ ] 02-02-PLAN.md -- Enemy health/death system + Hurtbox in Enemy.tscn + Events signals (enemy_died, skill_cast)
+- [ ] 02-03-PLAN.md -- Warrior CharacterClass resource (warrior.tres) + character class tests
+- [ ] 02-04-PLAN.md -- Player auto-movement rewrite + nearest-enemy targeting + class integration
+- [ ] 02-05-PLAN.md -- MeleeWeapon scene with Hitbox sweep attack on cooldown
+- [ ] 02-06-PLAN.md -- RangedWeapon + Projectile scene with lifetime and Hitbox
+- [ ] 02-07-PLAN.md -- Skill auto-cast system in Player + MeleeWeapon wired to Player._ready()
+- [ ] 02-08-PLAN.md -- Hit juice: freeze_frame + screen_shake in Game.gd + Camera2D + damage signal wiring
+- [ ] 02-09-PLAN.md -- Visual checkpoint: full auto-combat loop approved
 
 ### Phase 3: Enemies & Encounters
 **Goal**: Varied enemies with distinct behaviors challenge the player, culminating in a boss fight with unique mechanics
@@ -130,7 +136,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Rendering | 3/3 | Complete   | 2026-03-15 |
-| 2. Auto-Combat Core | 0/3 | Not started | - |
+| 2. Auto-Combat Core | 0/9 | Not started | - |
 | 3. Enemies & Encounters | 0/3 | Not started | - |
 | 4. Itemization | 0/4 | Not started | - |
 | 5. Dungeons & World | 0/3 | Not started | - |
