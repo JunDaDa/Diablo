@@ -2,16 +2,16 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
-stopped_at: Completed 02-auto-combat-core plan 02-01 (type contracts + test scaffolding)
-last_updated: "2026-03-16T00:16:16Z"
-last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs)
+status: completed
+stopped_at: Completed 02-auto-combat-core plan 02-02 (Enemy health, Hurtbox, targeting tests)
+last_updated: "2026-03-16T00:24:33.205Z"
+last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs, GUT green)
 progress:
   total_phases: 6
   completed_phases: 1
-  total_plans: 4
-  completed_plans: 4
-  percent: 37
+  total_plans: 12
+  completed_plans: 5
+  percent: 33
 ---
 
 # Project State
@@ -52,6 +52,7 @@ Progress: [███░░░░░░░] 33%
 *Updated after each plan completion*
 | Phase 01-foundation-rendering P02 | 1 | 2 tasks | 9 files |
 | Phase 01-foundation-rendering P03 | 9 min | 2 tasks | 10 files |
+| Phase 02-auto-combat-core P02 | 5min | 2 tasks | 5 files |
 
 ## Accumulated Context
 
@@ -73,6 +74,9 @@ Recent decisions affecting current work:
 - [Phase 02-auto-combat-core P01]: enable/disable on Hitbox/Hurtbox use set_deferred for CollisionShape2D.disabled, monitoring, monitorable — required for _physics_process calls
 - [Phase 02-auto-combat-core P01]: take_damage(damage, source) includes source param for future damage attribution without interface breakage
 - [Phase 02-auto-combat-core P01]: CollisionLayer/Mask values set in scene editor only — scripts document intent in comments, not code
+- [Phase 02-auto-combat-core]: Targeting tests use inline _find_nearest() helper — tests algorithm contract without Player scene overhead
+- [Phase 02-auto-combat-core]: _flash_tween tracked as class var and kill()ed before reassign — prevents stacked callbacks under rapid damage
+- [Phase 02-auto-combat-core]: enemy_died and skill_cast signals added to Events.gd in plan 02-02 (owned file, no conflict)
 
 ### Pending Todos
 
@@ -86,6 +90,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T00:16:16Z
-Stopped at: Completed 02-auto-combat-core plan 02-01 — type contracts and test scaffolding complete
+Last session: 2026-03-16T00:24:33.201Z
+Stopped at: Completed 02-auto-combat-core plan 02-02 (Enemy health, Hurtbox, targeting tests)
 Resume file: None
