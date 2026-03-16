@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-stopped_at: Completed 02-auto-combat-core plan 02-04 (Player auto-movement, targeting, Hurtbox)
-last_updated: "2026-03-16T00:40:09.637Z"
+stopped_at: Completed 02-auto-combat-core plan 02-05 (MeleeWeapon scene and hitbox tests)
+last_updated: "2026-03-16T00:43:40.571Z"
 last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs, GUT green)
 progress:
   total_phases: 6
   completed_phases: 1
   total_plans: 12
-  completed_plans: 7
+  completed_plans: 8
   percent: 33
 ---
 
@@ -55,6 +55,7 @@ Progress: [███░░░░░░░] 33%
 | Phase 02-auto-combat-core P02 | 5min | 2 tasks | 5 files |
 | Phase 02-auto-combat-core P03 | 6min | 2 tasks | 6 files |
 | Phase 02-auto-combat-core P04 | 8min | 2 tasks | 4 files |
+| Phase 02-auto-combat-core P05 | 4min | 2 tasks | 3 files |
 
 ## Accumulated Context
 
@@ -83,6 +84,8 @@ Recent decisions affecting current work:
 - [Phase 02-auto-combat-core]: GUT headless class_name resolution requires explicit preload of all script dependencies in test files — global_script_class_cache.cfg must include all class_name scripts
 - [Phase 02-auto-combat-core]: Cache-pattern targeting: _update_target() only re-scans enemies group when current_target is null/dead — avoids O(n) frame scan
 - [Phase 02-auto-combat-core]: GDScript type annotation: Dictionary value accessor returns Variant, so direction: Vector2 must be explicit — inference fails on untyped dict values
+- [Phase 02-auto-combat-core]: MeleeWeapon uses _owner_entity.get('current_target') for null-safe dynamic property access before wiring completes
+- [Phase 02-auto-combat-core]: Dual float countdown pattern: _cooldown_remaining gates attack trigger, _active_remaining controls hitbox window — both in _physics_process
 
 ### Pending Todos
 
@@ -96,6 +99,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T00:40:09.634Z
-Stopped at: Completed 02-auto-combat-core plan 02-04 (Player auto-movement, targeting, Hurtbox)
+Last session: 2026-03-16T00:43:40.567Z
+Stopped at: Completed 02-auto-combat-core plan 02-05 (MeleeWeapon scene and hitbox tests)
 Resume file: None
