@@ -1,11 +1,15 @@
-[gd_scene load_steps=4 format=3]
+[gd_scene load_steps=6 format=3]
 
 [ext_resource type="Script" path="res://scenes/entities/player/Player.gd" id="1"]
 [ext_resource type="Texture2D" path="res://assets/sprites/player/potato.png" id="2"]
+[ext_resource type="Script" path="res://src/combat/Hurtbox.gd" id="3"]
 
 [sub_resource type="CapsuleShape2D" id="1"]
 radius = 16.0
 height = 32.0
+
+[sub_resource type="CircleShape2D" id="2"]
+radius = 20.0
 
 [node name="Player" type="CharacterBody2D"]
 script = ExtResource("1")
@@ -21,3 +25,11 @@ position_smoothing_enabled = true
 position_smoothing_speed = 5.0
 process_callback = 1
 zoom = Vector2(0.8, 0.8)
+
+[node name="Hurtbox" type="Area2D" parent="." groups=["hurtboxes"]]
+collision_layer = 2
+collision_mask = 0
+script = ExtResource("3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Hurtbox"]
+shape = SubResource("2")

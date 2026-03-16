@@ -4,6 +4,7 @@
 [ext_resource type="PackedScene" path="res://scenes/entities/enemy/Enemy.tscn" id="2"]
 [ext_resource type="TileSet" uid="uid://d0hpwg3ri5iyn" path="res://assets/tiles/tileset.tres" id="3"]
 [ext_resource type="Script" uid="uid://bdoer02x7wvuj" path="res://scenes/world/World.gd" id="4"]
+[ext_resource type="Resource" path="res://assets/classes/warrior.tres" id="5"]
 
 [node name="World" type="Node2D" unique_id=666652865]
 script = ExtResource("4")
@@ -22,6 +23,7 @@ tile_set = ExtResource("3")
 y_sort_enabled = true
 
 [node name="Player" parent="SortableLayer/Entities" unique_id=332990881 instance=ExtResource("1")]
+character_class = ExtResource("5")
 
 [node name="Enemy" parent="SortableLayer/Entities" unique_id=590213345 instance=ExtResource("2")]
 position = Vector2(128, 64)
