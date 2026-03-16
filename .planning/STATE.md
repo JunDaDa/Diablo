@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-stopped_at: Completed 02-auto-combat-core plan 02-06 (RangedWeapon + Projectile scenes, direction tests)
-last_updated: "2026-03-16T00:48:06.498Z"
+stopped_at: Completed 02-auto-combat-core plan 02-07 (skill auto-cast system + MeleeWeapon wiring)
+last_updated: "2026-03-16T00:53:06.978Z"
 last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs, GUT green)
 progress:
   total_phases: 6
   completed_phases: 1
   total_plans: 12
-  completed_plans: 9
+  completed_plans: 10
   percent: 33
 ---
 
@@ -57,6 +57,7 @@ Progress: [███░░░░░░░] 33%
 | Phase 02-auto-combat-core P04 | 8min | 2 tasks | 4 files |
 | Phase 02-auto-combat-core P05 | 4min | 2 tasks | 3 files |
 | Phase 02-auto-combat-core P06 | 2min | 2 tasks | 5 files |
+| Phase 02-auto-combat-core P07 | 3min | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -89,6 +90,9 @@ Recent decisions affecting current work:
 - [Phase 02-auto-combat-core]: Dual float countdown pattern: _cooldown_remaining gates attack trigger, _active_remaining controls hitbox window — both in _physics_process
 - [Phase 02-auto-combat-core]: Projectile hitbox.enable() called in _ready() — always active in flight (unlike MeleeWeapon toggle)
 - [Phase 02-auto-combat-core]: RangedWeapon uses get_node_or_null('SortableLayer/Entities') with fallback — defensive against test environments without World.tscn
+- [Phase 02-auto-combat-core]: MeleeWeapon wired via Player._ready() (not World.tscn) — player owns weapon lifecycle, _owner_entity set at runtime
+- [Phase 02-auto-combat-core]: Skill cooldowns initialize to full cooldown value in _ready() — prevents first-frame burst cast on game start
+- [Phase 02-auto-combat-core]: SELF_BUFF restore timer uses process_always=false — buff duration is gameplay time, pauses during freeze frames
 
 ### Pending Todos
 
@@ -102,6 +106,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T00:48:06.493Z
-Stopped at: Completed 02-auto-combat-core plan 02-06 (RangedWeapon + Projectile scenes, direction tests)
+Last session: 2026-03-16T00:53:06.974Z
+Stopped at: Completed 02-auto-combat-core plan 02-07 (skill auto-cast system + MeleeWeapon wiring)
 Resume file: None
