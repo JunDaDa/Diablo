@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="CharacterClass" format=3]
+
+[ext_resource type="Script" path="res://src/resources/CharacterClass.gd" id="1"]
+[ext_resource type="Resource" path="res://assets/classes/warrior_sword.tres" id="2"]
+[ext_resource type="Resource" path="res://assets/classes/skill_ground_slam.tres" id="3"]
+[ext_resource type="Resource" path="res://assets/classes/skill_battle_cry.tres" id="4"]
+
+[resource]
+script = ExtResource("1")
+class_name_display = "Warrior"
+class_description = "A melee fighter who closes on enemies and cleaves through packs."
+base_health = 100
+base_speed = 200.0
+base_damage_multiplier = 1.0
+starting_weapon = ExtResource("2")
+skills = [ExtResource("3"), ExtResource("4")]
