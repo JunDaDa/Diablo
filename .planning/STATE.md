@@ -4,7 +4,7 @@ milestone: v1.0
 milestone_name: milestone
 status: completed
 stopped_at: Completed 02-auto-combat-core plan 02-09 (visual combat loop checkpoint — Phase 2 complete)
-last_updated: "2026-03-16T01:03:26.216Z"
+last_updated: "2026-03-16T01:07:48.612Z"
 last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs, GUT green)
 progress:
   total_phases: 6
