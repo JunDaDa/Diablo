@@ -29,6 +29,8 @@ var _wobble_speed: float = 0.0
 
 func _ready() -> void:
 	add_to_group("player")
+	# Register Camera2D with Game autoload so screen_shake can reference it
+	Game.register_camera($Camera2D)
 	# Load stats from CharacterClass resource if assigned in the editor
 	if character_class != null:
 		_max_health = character_class.base_health
