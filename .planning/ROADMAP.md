@@ -136,7 +136,7 @@ Phases execute in numeric order: 1 -> 2 -> 3 -> 4 -> 5 -> 6
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation & Rendering | 3/3 | Complete   | 2026-03-15 |
-| 2. Auto-Combat Core | 3/9 | In Progress|  |
+| 2. Auto-Combat Core | 4/9 | In Progress|  |
 | 3. Enemies & Encounters | 0/3 | Not started | - |
 | 4. Itemization | 0/4 | Not started | - |
 | 5. Dungeons & World | 0/3 | Not started | - |

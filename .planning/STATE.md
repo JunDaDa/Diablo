@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: completed
-stopped_at: Completed 02-auto-combat-core plan 02-03 (Warrior CharacterClass resource and tests)
-last_updated: "2026-03-16T00:32:39.234Z"
+stopped_at: Completed 02-auto-combat-core plan 02-04 (Player auto-movement, targeting, Hurtbox)
+last_updated: "2026-03-16T00:40:09.637Z"
 last_activity: 2026-03-16 -- Completed plan 02-01 (resource/combat type scripts + 6 GUT test stubs, GUT green)
 progress:
   total_phases: 6
   completed_phases: 1
   total_plans: 12
-  completed_plans: 6
+  completed_plans: 7
   percent: 33
 ---
 
@@ -54,6 +54,7 @@ Progress: [███░░░░░░░] 33%
 | Phase 01-foundation-rendering P03 | 9 min | 2 tasks | 10 files |
 | Phase 02-auto-combat-core P02 | 5min | 2 tasks | 5 files |
 | Phase 02-auto-combat-core P03 | 6min | 2 tasks | 6 files |
+| Phase 02-auto-combat-core P04 | 8min | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -80,6 +81,8 @@ Recent decisions affecting current work:
 - [Phase 02-auto-combat-core]: enemy_died and skill_cast signals added to Events.gd in plan 02-02 (owned file, no conflict)
 - [Phase 02-auto-combat-core]: Skills use non-zero cooldowns (6.0/12.0s) in warrior.tres — Player._skill_cooldowns initializes to these values to prevent first-frame cast
 - [Phase 02-auto-combat-core]: GUT headless class_name resolution requires explicit preload of all script dependencies in test files — global_script_class_cache.cfg must include all class_name scripts
+- [Phase 02-auto-combat-core]: Cache-pattern targeting: _update_target() only re-scans enemies group when current_target is null/dead — avoids O(n) frame scan
+- [Phase 02-auto-combat-core]: GDScript type annotation: Dictionary value accessor returns Variant, so direction: Vector2 must be explicit — inference fails on untyped dict values
 
 ### Pending Todos
 
@@ -93,6 +96,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-16T00:32:39.230Z
-Stopped at: Completed 02-auto-combat-core plan 02-03 (Warrior CharacterClass resource and tests)
+Last session: 2026-03-16T00:40:09.634Z
+Stopped at: Completed 02-auto-combat-core plan 02-04 (Player auto-movement, targeting, Hurtbox)
 Resume file: None
