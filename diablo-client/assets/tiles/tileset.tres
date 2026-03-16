@@ -1,4 +1,4 @@
-[gd_resource type="TileSet" load_steps=2 format=3]
+[gd_resource type="TileSet" format=3 uid="uid://d0hpwg3ri5iyn"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_1"]
 texture_region_size = Vector2i(128, 64)

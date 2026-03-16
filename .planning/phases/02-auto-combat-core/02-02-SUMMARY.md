@@ -87,7 +87,7 @@ Each task was committed atomically:
 1. **Task 1: Rewrite Enemy.gd with health, is_dead, and death signal** - `2923ba0` (feat)
 2. **Task 2: Add Hurtbox to Enemy.tscn + fill targeting tests** - `74e03e6` (feat)
 
-**Plan metadata:** _(to be added by final commit)_
+**Plan metadata:** `97f20c3` (docs: complete plan summary)
 
 _Note: TDD tasks — tests written first (RED confirmed), then implementation (GREEN), no refactor needed._
 

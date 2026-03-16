@@ -134,3 +134,7 @@ None - no external service configuration required.
 ---
 *Phase: 02-auto-combat-core*
 *Completed: 2026-03-16*
+
+## Self-Check: PASSED
+
+All 6 files created/modified exist on disk. Both task commits (5f0ecfd, ccacef1) confirmed in git log. GUT suite: 24 passing, 13 pending, 0 failures.
