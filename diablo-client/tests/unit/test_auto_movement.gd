@@ -33,9 +33,10 @@ func test_player_moves_toward_target() -> void:
 	var candidates := [{"pos": enemy_pos, "is_dead": false}]
 	var target := _find_nearest(player_pos, candidates)
 	assert_false(target.is_empty(), "Target found when enemy exists")
-	var dist := player_pos.distance_to(target["pos"])
+	var target_pos: Vector2 = target["pos"]
+	var dist := player_pos.distance_to(target_pos)
 	assert_true(dist > ATTACK_RANGE, "Enemy is outside attack range (dist=%s)" % dist)
-	var direction := (target["pos"] - player_pos).normalized()
+	var direction: Vector2 = (target_pos - player_pos).normalized()
 	assert_almost_eq(direction.x, 1.0, 0.01, "Direction.x should be ~1.0 (moving right)")
 
 func test_player_stops_at_attack_range() -> void:
